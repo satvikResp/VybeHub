@@ -538,8 +538,7 @@ Contributions, suggestions, and bug reports are welcome. Feel free to open an is
 
 ## 👨‍💻 Original Developer
 
-**SATVIK**
-** & **
+**SATVIK & **
 **YASH**
 
 ---
